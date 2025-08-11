@@ -42,9 +42,9 @@ encoder_only/
 
 ## 主要模块说明
 
-encoder_model.py ：ByteBERT编码器主结构
-PacketByteDataset.py ：数据集读取和Mask、标签处理
-cpt_run.py/cpt_run_no_chunks.py ：CPT预训练主流程
-sft_run.py ：SFT下游有监督训练流程
-日志（.log）/权重/可视化输出自动保存于相应目录
+encoder_model.py ：ByteBERT编码器主结构；
+PacketByteDataset.py ：数据集读取和Mask、标签处理；
+cpt_run.py/cpt_run_no_chunks.py ：CPT预训练主流程；
+sft_run.py ：SFT下游有监督训练流程；
+日志（.log）/权重/可视化输出自动保存于相应目录；
 data_preprocess ：从raw_data文件夹中获取原始数据进行数据预处理
